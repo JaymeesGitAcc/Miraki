@@ -1,0 +1,92 @@
+export const categories = [
+  {
+    id: "adult-rakhi",
+    name: "Adult Rakhi",
+    slug: "adult-rakhi",
+    icon: "AR",
+  },
+  {
+    id: "kids-rakhi",
+    name: "Kids Rakhi",
+    slug: "kids-rakhi",
+    icon: "KR",
+  },
+  {
+    id: "lumba-pair-rakhi",
+    name: "Lumba & Pair Rakhi",
+    slug: "lumba-pair-rakhi",
+    icon: "LR",
+  },
+  {
+    id: "torans-bandanwar",
+    name: "Torans / Bandanwar",
+    slug: "torans-bandanwar",
+    icon: "T",
+  },
+  {
+    id: "hangings",
+    name: "Hangings",
+    slug: "hangings",
+    icon: "H",
+  },
+  {
+    id: "candles",
+    name: "Candles",
+    slug: "candles",
+    icon: "C",
+  },
+  {
+    id: "gifts",
+    name: "Gifts",
+    slug: "gifts",
+    icon: "G",
+  },
+  {
+    id: "envelopes-cards",
+    name: "Envelopes & Cards",
+    slug: "envelopes-cards",
+    icon: "EC",
+  },
+  {
+    id: "keychains-bag-charms",
+    name: "Keychains & Bag Charms",
+    slug: "keychains-bag-charms",
+    icon: "KC",
+  },
+  {
+    id: "poshak",
+    name: "Poshak",
+    slug: "poshak",
+    icon: "P",
+  },
+  {
+    id: "accessories",
+    name: "Accessories",
+    slug: "accessories",
+    icon: "A",
+  },
+  {
+    id: "jewellery",
+    name: "Jewellery",
+    slug: "jewellery",
+    icon: "J",
+  },
+  {
+    id: "ring-platter",
+    name: "Ring Platter",
+    slug: "ring-platter",
+    icon: "RP",
+  },
+  {
+    id: "hampers",
+    name: "Hampers",
+    slug: "hampers",
+    icon: "HM",
+  },
+  {
+    id: "frames",
+    name: "Frames",
+    slug: "frames",
+    icon: "F",
+  },
+]

@@ -1,0 +1,174 @@
+import {
+  ChevronRight,
+  CirclePlay,
+  Heart,
+  PackageCheck,
+  ShoppingBag,
+  Truck,
+} from "lucide-react"
+import ProductCard from "@/components/ProductCard"
+import LeafTitle from "@/components/LeafTitle"
+import { Link } from "react-router-dom"
+import { categories } from "@/data/categories"
+import { products } from "@/data/products"
+
+const featuredProducts = products.filter((product) => product.featured)
+
+function Home() {
+  return (
+    <div>
+      <section
+        className={`hero bg-background bg-[url("/images/banners/hero-banner.webp")] bg-cover bg-center`}
+        id="hero"
+      >
+        <div className="hero-copy">
+          <p className="eyebrow">Handmade. Heartmade.</p>
+          <h1>
+            Handcrafted
+            <br />
+            Creations for
+            <br />
+            <em>Every Occasion</em>
+          </h1>
+          <p className="lead">
+            Unique handmade gifts, decor and more
+            <br className="desktop-only" /> to make every moment special.
+          </p>
+          <div className="hero-buttons">
+            <a className="primary-btn" href="#featured">
+              Explore Collection
+            </a>
+            <a className="secondary-btn" href="#about">
+              <CirclePlay /> Our Story
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="categories container" id="categories">
+        <LeafTitle>Shop by Category</LeafTitle>
+        <div className="category-layout">
+          <div className="category-grid">
+            {categories.map(({ id, name, slug, icon }) => (
+              <Link to={`/categories/${slug}`} className="category" key={id}>
+                <span className="category-art">{icon}</span>
+                <b>{name}</b>
+              </Link>
+            ))}
+          </div>
+          <aside className="kids-aside">
+            <div>
+              <h3>Kids Workshops</h3>
+              <p>
+                Offline &amp; Online
+                <br />
+                Fun, creative and
+                <br />
+                hands-on learning
+                <br />
+                for kids.
+              </p>
+              <a href="#workshops">
+                Explore Workshops <ChevronRight />
+              </a>
+            </div>
+            <span className="kid-emoji">🎨</span>
+          </aside>
+        </div>
+      </section>
+
+      <section className="featured" id="featured">
+        <div className="container">
+          <div className="section-heading">
+            <LeafTitle>Featured Creations</LeafTitle>
+            <a href="#featured" className="view-all">
+              View All
+            </a>
+          </div>
+          <div className="product-grid">
+            {featuredProducts.map((product, index) => (
+              <ProductCard key={index} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="workshops container" id="workshops">
+        <LeafTitle>Kids Workshops</LeafTitle>
+        <div className="workshop-grid">
+          <article className="workshop-card cool">
+            <div>
+              <h3>Offline Workshops</h3>
+              <p>
+                Join our in-person workshops and let your kids explore their
+                creativity with fun activities.
+              </p>
+              <a className="secondary-btn compact" href="#footer">
+                Know More <ChevronRight />
+              </a>
+            </div>
+            <img
+              src="/images/placeholder-product.webp"
+              alt="Children crafting together"
+            />
+          </article>
+          <article className="workshop-card warm">
+            <div>
+              <h3>Online Workshops</h3>
+              <p>
+                Join from the comfort of your home. Creative learning made easy
+                and exciting!
+              </p>
+              <a className="secondary-btn compact" href="#footer">
+                Know More <ChevronRight />
+              </a>
+            </div>
+            <img
+              src="/images/placeholder-product.webp"
+              alt="Online creative workshop"
+            />
+          </article>
+        </div>
+      </section>
+
+      <section className="benefits">
+        <div className="container benefit-grid">
+          <span>
+            <Heart />{" "}
+            <b>
+              Handmade
+              <br />
+              With Love
+            </b>
+          </span>
+          <span>
+            <PackageCheck />{" "}
+            <b>
+              Premium Quality
+              <br />
+              You Can Trust
+            </b>
+          </span>
+          <span>
+            <ShoppingBag />{" "}
+            <b>
+              Custom Orders
+              <br />
+              Available
+            </b>
+          </span>
+          <span>
+            <Truck />{" "}
+            <b>
+              Pan India Delivery
+              <br />
+              Safe &amp; Reliable
+            </b>
+          </span>
+        </div>
+      </section>
+    </div>
+  )
+}
+
+export default Home
