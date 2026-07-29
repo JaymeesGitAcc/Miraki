@@ -102,12 +102,7 @@ button {
   align-items: center;
   padding: 0 12px;
 }
-.wordmark {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  min-width: 225px;
-}
+
 .logo-stamp {
   width: 60px;
   height: 68px;
@@ -120,18 +115,7 @@ button {
   font: 600 34px var(--font-display);
   transform: rotate(-5deg);
 }
-.wordmark b {
-  display: block;
-  color: var(--color-text);
-  font: 500 40px/36px var(--font-display);
-  letter-spacing: -1.4px;
-}
-.wordmark small {
-  display: block;
-  margin: 3px 0 0 39px;
-  color: var(--color-text-secondary);
-  font-size: 10px;
-}
+
 .nav {
   margin: 0 auto;
   display: flex;
@@ -214,9 +198,6 @@ button {
   display: grid;
   grid-template-columns: minmax(300px, 49%) 51%;
   overflow: hidden;
-  /* background:
-    radial-gradient(circle at 8% 20%, var(--color-surface), transparent 24%),
-    var(--color-muted); */
 }
 .hero-copy {
   max-width: 580px;
@@ -552,17 +533,10 @@ footer {
   grid-template-columns: 1.45fr 0.75fr 0.95fr 1.25fr;
   gap: 42px;
 }
-.footer-brand .wordmark {
-  min-width: 0;
-}
 .footer-brand .logo-stamp {
   width: 51px;
   height: 57px;
   font-size: 29px;
-}
-.footer-brand .wordmark b {
-  font-size: 32px;
-  line-height: 29px;
 }
 .footer-brand p {
   max-width: 220px;
@@ -647,7 +621,6 @@ footer {
     padding-left: 32px;
   }
   .hero-image:before {
-    /* left: -62px; */
     display: none;
   }
 }
@@ -661,23 +634,6 @@ footer {
   .header-inner {
     height: 78px;
     padding: 0 16px;
-  }
-  .wordmark {
-    min-width: auto;
-  }
-  .logo-stamp {
-    width: 43px;
-    height: 48px;
-    font-size: 24px;
-    border-radius: 15px 7px;
-  }
-  .wordmark b {
-    font-size: 28px;
-    line-height: 25px;
-  }
-  .wordmark small {
-    margin-left: 23px;
-    font-size: 8px;
   }
   .mobile-menu {
     display: grid;

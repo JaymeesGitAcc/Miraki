@@ -8,14 +8,15 @@ import {
   Truck,
   X,
 } from "lucide-react"
-import Wordmark from "@/components/Wordmark"
 import { Link, Outlet } from "react-router-dom"
 import { useState } from "react"
+import Logo from "@/components/Logo"
 
 export default function MainLayout() {
   const [menuOpen, setMenuOpen] = useState(false)
   const date = new Date()
   const currentYear = date.getFullYear()
+  const phone = import.meta.env.VITE_WHATSAPP_NUMBER
   return (
     <div className="site-shell">
       <div className="utility">
@@ -38,7 +39,7 @@ export default function MainLayout() {
       </div>
       <header className="header" id="home">
         <div className="header-inner">
-          <Wordmark />
+          <Logo />
           <button
             className="icon-btn mobile-menu"
             onClick={() => setMenuOpen(!menuOpen)}
@@ -72,7 +73,7 @@ export default function MainLayout() {
       <footer id="footer">
         <div className="container footer-grid">
           <div className="footer-brand">
-            <Wordmark />
+            <Logo />
             <p>
               Handcrafted treasures for your home, gifts and celebrations. Made
               with love, just for you!
@@ -102,14 +103,14 @@ export default function MainLayout() {
           <div>
             <h4>Get in Touch</h4>
             <p>
-              <Phone /> +91 {import.meta.env.VITE_WHATSAPP_NUMBER}
+              <Phone /> {phone.split("").slice(2).join("")}
             </p>
             <p>✉ hello@merakibychhavi.com</p>
             <p>
               <MapPin /> India
             </p>
             <a className="whatsapp-btn footer-wa" href="#">
-               Chat on WhatsApp
+              Chat on WhatsApp
             </a>
           </div>
         </div>
