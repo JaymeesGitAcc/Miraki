@@ -310,6 +310,16 @@ button {
   text-align: center;
   font: 500 27px var(--font-display);
 }
+.special-title {
+  color: var(--color-text);
+  text-align: center;
+  font: 500 27px var(--font-display);
+}
+
+.special-title .icon {
+  color: var(--color-text);
+}
+
 .section-title i {
   color: var(--color-sage);
   font: 18px var(--font-sans);

@@ -1,6 +1,6 @@
-import LeafTitle from "@/components/LeafTitle"
 import PlaceholderCategory from "@/components/PlaceholderCategory"
 import ProductCard from "@/components/ProductCard"
+import SpecialTitle from "@/components/SpecialTitle"
 import { products } from "@/data/products"
 import { useParams } from "react-router-dom"
 
@@ -21,7 +21,7 @@ function CategoryPage() {
   return (
     <div className="min-h-[500px] bg-white p-4">
       <div className="py-6">
-        <LeafTitle>{pageTitle}</LeafTitle>
+        <SpecialTitle>{pageTitle}</SpecialTitle>
       </div>
       <div className="flex justify-center gap-6 flex-wrap">
         {filteredProducts.map((product, index) => (

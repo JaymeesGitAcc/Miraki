@@ -7,10 +7,10 @@ import {
   Truck,
 } from "lucide-react"
 import ProductCard from "@/components/ProductCard"
-import LeafTitle from "@/components/LeafTitle"
 import { Link } from "react-router-dom"
 import { categories } from "@/data/categories"
 import { products } from "@/data/products"
+import SpecialTitle from "@/components/SpecialTitle"
 
 const featuredProducts = products.filter((product) => product.featured)
 
@@ -46,7 +46,7 @@ function Home() {
       </section>
 
       <section className="categories container" id="categories">
-        <LeafTitle>Shop by Category</LeafTitle>
+        <SpecialTitle>Shop by Category</SpecialTitle>
         <div className="category-layout">
           <div className="category-grid">
             {categories.map(({ id, name, slug, icon }) => (
@@ -80,7 +80,7 @@ function Home() {
       <section className="featured" id="featured">
         <div className="container">
           <div className="section-heading">
-            <LeafTitle>Featured Creations</LeafTitle>
+            <SpecialTitle>Featured Creations</SpecialTitle>
             <a href="#featured" className="view-all">
               View All
             </a>
@@ -94,7 +94,7 @@ function Home() {
       </section>
 
       <section className="workshops container" id="workshops">
-        <LeafTitle>Kids Workshops</LeafTitle>
+        <SpecialTitle>Kids Workshops</SpecialTitle>
         <div className="workshop-grid">
           <article className="workshop-card cool">
             <div>

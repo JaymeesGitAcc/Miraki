@@ -1,6 +1,7 @@
 import {
-  ChevronDown,
+  Copyright,
   Heart,
+  Mail,
   MapPin,
   Menu,
   Phone,
@@ -11,6 +12,8 @@ import {
 import { Link, Outlet } from "react-router-dom"
 import { useState } from "react"
 import Logo from "@/components/Logo"
+import WhatsappIcon from "@/components/icons/WhatsappIcon"
+import SocialLinks from "@/components/SocialLinks"
 
 export default function MainLayout() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -30,10 +33,8 @@ export default function MainLayout() {
           <span>
             <ShieldCheck /> Secure Packaging
           </span>
-          <div className="socials">
-            <b>◎</b>
-            <b>f</b>
-            <span className="social-wa">◔</span>
+          <div className="ml-auto">
+            <SocialLinks />
           </div>
         </div>
       </div>
@@ -52,7 +53,7 @@ export default function MainLayout() {
               Home
             </Link>
             <Link to="/#categories">
-              Shop <ChevronDown />
+              Shop
             </Link>
             <Link to="/#workshops">Workshops</Link>
             <Link to="/#about">About Us</Link>
@@ -60,7 +61,7 @@ export default function MainLayout() {
           </nav>
           <div className="actions">
             <a className="icon-btn outlined" href="#" aria-label="WhatsApp">
-              ◔
+              <WhatsappIcon />
             </a>
           </div>
         </div>
@@ -78,11 +79,7 @@ export default function MainLayout() {
               Handcrafted treasures for your home, gifts and celebrations. Made
               with love, just for you!
             </p>
-            <div className="footer-social">
-              <span>◎</span>
-              <span>f</span>
-              <span>◔</span>
-            </div>
+            <SocialLinks />
           </div>
           <div>
             <h4>Quick Links</h4>
@@ -105,19 +102,23 @@ export default function MainLayout() {
             <p>
               <Phone /> {phone.split("").slice(2).join("")}
             </p>
-            <p>✉ hello@merakibychhavi.com</p>
+            <p>
+              <Mail /> hello@merakibychhavi.com
+            </p>
             <p>
               <MapPin /> India
             </p>
-            <a className="whatsapp-btn footer-wa" href="#">
+            <button className="whatsapp-btn">
+              <WhatsappIcon className="h-4 w-4" />
               Chat on WhatsApp
-            </a>
+            </button>
           </div>
         </div>
-        <div className="copyright container">
-          <span>© {currentYear} Meraki By Chhavi. All Rights Reserved.</span>
-          <span>♥</span>
-          <span>Made with love ♡</span>
+        <div className="flex items-center justify-center">
+          <div className="flex items-center gap-1 text-[11px] text-[#3d332e]">
+            <Copyright size={14} /> {currentYear} Meraki By Chhavi. All Rights
+            Reserved.
+          </div>
         </div>
       </footer>
     </div>

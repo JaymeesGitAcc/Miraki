@@ -1,5 +1,6 @@
 import { openWhatsApp } from "@/utils/whatsapp"
 import { IndianRupee } from "lucide-react"
+import WhatsappIcon from "@/components/icons/WhatsappIcon"
 
 export default function ProductCard({ product, className = "" }) {
   const name = product.actualName || product.name || ""
@@ -15,7 +16,8 @@ export default function ProductCard({ product, className = "" }) {
           <p>{product.price}</p>
         </div>
         <button className="whatsapp-btn" onClick={() => openWhatsApp(product)}>
-          ◔ Enquire on WhatsApp
+          <WhatsappIcon className="h-4 w-4" />
+          Enquire on WhatsApp
         </button>
       </div>
     </article>
