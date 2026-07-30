@@ -606,6 +606,33 @@ footer {
   font-size: 16px;
   margin-top: -5px;
 }
+
+/**** About Section stylings start ****/
+.about {
+  background-color: var(--color-muted);
+}
+
+.about .about-pic {
+  background-color: var(--color-muted);
+}
+
+.about-text h1 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.about-text h1 span {
+  color: var(--color-primary)
+}
+.our-story-heading {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/**** About Section stylings end ****/
+
 @media (max-width: 900px) {
   .utility-inner {
     gap: 18px;
@@ -777,5 +804,15 @@ footer {
   }
   .footer-grid {
     gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-text h1 {
+    font-size: 1.7rem;
+  }
+
+  .our-story-heading {
+    font-size: 1.3rem;
   }
 }

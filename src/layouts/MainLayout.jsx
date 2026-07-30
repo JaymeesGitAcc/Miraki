@@ -56,7 +56,7 @@ export default function MainLayout() {
               Shop
             </Link>
             <Link to="/#workshops">Workshops</Link>
-            <Link to="/#about">About Us</Link>
+            <Link to="/about">About Us</Link>
             <Link to="/#footer">Contact Us</Link>
           </nav>
           <div className="actions">
