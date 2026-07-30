@@ -20,6 +20,13 @@ export default function MainLayout() {
   const date = new Date()
   const currentYear = date.getFullYear()
   const phone = import.meta.env.VITE_WHATSAPP_NUMBER
+
+  const closeMenu = () => {
+    if (menuOpen) {
+      setMenuOpen(false)
+    }
+  }
+
   return (
     <div className="site-shell">
       <div className="utility">
@@ -49,15 +56,21 @@ export default function MainLayout() {
             {menuOpen ? <X /> : <Menu />}
           </button>
           <nav className={menuOpen ? "nav nav-open" : "nav"}>
-            <Link className="" to="/">
+            <Link className="" to="/" onClick={closeMenu}>
               Home
             </Link>
-            <Link to="/#categories">
+            <Link to="/#categories" onClick={closeMenu}>
               Shop
             </Link>
-            <Link to="/#workshops">Workshops</Link>
-            <Link to="/about">About Us</Link>
-            <Link to="/#footer">Contact Us</Link>
+            <Link to="/#workshops" onClick={closeMenu}>
+              Workshops
+            </Link>
+            <Link to="/about" onClick={closeMenu}>
+              About Us
+            </Link>
+            <Link to="/#footer" onClick={closeMenu}>
+              Contact Us
+            </Link>
           </nav>
           <div className="actions">
             <a className="icon-btn outlined" href="#" aria-label="WhatsApp">
@@ -114,8 +127,8 @@ export default function MainLayout() {
             </button>
           </div>
         </div>
-        <div className="flex items-center justify-center">
-          <div className="flex items-center gap-1 text-[11px] text-[#3d332e]">
+        <div className="flex items-center justify-center py-2">
+          <div className="flex items-center gap-1 text-[11px] text-[#c96868]">
             <Copyright size={14} /> {currentYear} Meraki By Chhavi. All Rights
             Reserved.
           </div>
