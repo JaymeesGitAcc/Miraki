@@ -1,6 +1,7 @@
 import PlaceholderCategory from "@/components/PlaceholderCategory"
 import ProductCard from "@/components/ProductCard"
 import SpecialTitle from "@/components/SpecialTitle"
+import { categories } from "@/data/categories"
 import { products } from "@/data/products"
 import { useParams } from "react-router-dom"
 
@@ -11,10 +12,7 @@ function CategoryPage() {
     (product) => product.category === slug,
   )
 
-  const pageTitle = slug
-    ?.split("-")
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-    .join(" ")
+  const pageTitle = categories.find(c => c.slug === slug)?.name || "Title";
 
   if (filteredProducts.length === 0) return <PlaceholderCategory />
 
