@@ -5,6 +5,7 @@ import CategoryPage from "@/pages/CategoryPage"
 import ScrollToHash from "@/components/ScrollToHash"
 import ScrollToTop from "@/components/ScrollToTop"
 import AboutPage from "@/pages/AboutPage"
+import CataloguePage from "@/pages/CataloguePage"
 
 function App() {
   return (
@@ -14,8 +15,9 @@ function App() {
       <Routes>
         <Route path="/" element={<MainLayout />}>
           <Route index element={<Home />} />
-          <Route path="categories/:slug" element={<CategoryPage />}/>
-          <Route path="about" element={<AboutPage />}/>
+          <Route path="categories/:slug" element={<CategoryPage />} />
+          <Route path="about" element={<AboutPage />} />
+          <Route path="catalogue" element={<CataloguePage />} />
         </Route>
       </Routes>
     </BrowserRouter>

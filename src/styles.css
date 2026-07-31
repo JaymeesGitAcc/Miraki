@@ -4,6 +4,21 @@
 @theme {
   --font-sans: "DM Sans", sans-serif;
   --font-display: "Playfair Display", serif;
+  --color-primary: #d97a7a;
+  --color-primary-hover: #c96868;
+  --color-background: #fff9f5;
+  --color-surface: #ffffff;
+  --color-muted: #f9f1ea;
+  --color-text: #3d332e;
+  --color-text-secondary: #6e655f;
+  --color-text-light: #9b928c;
+  --color-peach: #f6d6c2;
+  --color-blush: #f4d6dc;
+  --color-blue: #d6e8f2;
+  --color-sage: #d7e4d1;
+  --color-gold: #ddba78;
+  --color-border: #efe5dd;
+  --color-whatsapp: #c96868;
 }
 
 :root {
@@ -623,12 +638,16 @@ footer {
 }
 
 .about-text h1 span {
-  color: var(--color-primary)
+  color: var(--color-primary);
 }
 .our-story-heading {
   font-family: var(--font-display);
   font-size: 2rem;
   font-weight: bold;
+}
+
+.primary-font {
+  font-family: var(--font-display);
 }
 
 /**** About Section stylings end ****/

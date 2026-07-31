@@ -35,9 +35,9 @@ function Home() {
             <br className="desktop-only" /> to make every moment special.
           </p>
           <div className="hero-buttons">
-            <a className="primary-btn" href="#featured">
+            <Link to="/catalogue" className="primary-btn" href="#featured">
               Explore Collection
-            </a>
+            </Link>
             <a className="secondary-btn" href="#about">
               <CirclePlay /> Our Story
             </a>

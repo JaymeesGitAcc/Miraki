@@ -65,6 +65,9 @@ export default function MainLayout() {
             <Link to="/#workshops" onClick={closeMenu}>
               Workshops
             </Link>
+            <Link to="/catalogue" onClick={closeMenu}>
+              Catalogue
+            </Link>
             <Link to="/about" onClick={closeMenu}>
               About Us
             </Link>
@@ -96,11 +99,11 @@ export default function MainLayout() {
           </div>
           <div>
             <h4>Quick Links</h4>
-            <a href="#home">Home</a>
-            <a href="#categories">Shop</a>
-            <a href="#workshops">Kids Workshops</a>
-            <a href="#about">About Us</a>
-            <a href="#footer">Contact Us</a>
+            <Link to="/">Home</Link>
+            <Link to="/#categories">Shop</Link>
+            <Link to="/#workshops">Kids Workshops</Link>
+            <Link to="/about">About Us</Link>
+            <Link to="/#footer">Contact Us</Link>
           </div>
           <div>
             <h4>Customer Care</h4>
