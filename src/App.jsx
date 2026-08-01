@@ -8,6 +8,7 @@ import AboutPage from "@/pages/AboutPage"
 import CataloguePage from "@/pages/CataloguePage"
 import ProductPage from "@/pages/ProductPage"
 import NotFoundPage from "@/pages/NotFoundPage"
+import WorkshopPage from "@/pages/WorkshopPage"
 
 function App() {
   return (
@@ -20,8 +21,9 @@ function App() {
           <Route path="categories/:slug" element={<CategoryPage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="catalogue" element={<CataloguePage />} />
-          <Route path="products/:id" element={<ProductPage />}/>
-          <Route path="*" element={<NotFoundPage />}/>
+          <Route path="products/:id" element={<ProductPage />} />
+          <Route path="/workshops" element={<WorkshopPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

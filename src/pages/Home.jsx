@@ -80,9 +80,9 @@ function Home() {
                 <br />
                 for kids.
               </p>
-              <a href="#workshops">
+              <Link to="/workshops">
                 Explore Workshops <ChevronRight />
-              </a>
+              </Link>
             </div>
             <span className="kid-emoji">🎨</span>
           </aside>
@@ -112,9 +112,9 @@ function Home() {
                 Join our in-person workshops and let your kids explore their
                 creativity with fun activities.
               </p>
-              <a className="secondary-btn compact" href="#footer">
+              <Link className="secondary-btn compact" to="/workshops">
                 Know More <ChevronRight />
-              </a>
+              </Link>
             </div>
             <img
               src="/images/placeholder-product.webp"
@@ -128,9 +128,9 @@ function Home() {
                 Join from the comfort of your home. Creative learning made easy
                 and exciting!
               </p>
-              <a className="secondary-btn compact" href="#footer">
+              <Link className="secondary-btn compact" to="/workshops">
                 Know More <ChevronRight />
-              </a>
+              </Link>
             </div>
             <img
               src="/images/placeholder-product.webp"
