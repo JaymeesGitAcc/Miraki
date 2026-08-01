@@ -244,7 +244,8 @@ button {
 }
 .hero h1 {
   margin: 0;
-  font: 500 clamp(40px, 4vw, 57px)/1.08 var(--font-display);
+  /* font: 500 clamp(32px, 4vw, 57px)/1.08 var(--font-display); */
+  font-family: var(--font-display);
   color: var(--color-text);
 }
 .hero h1 em {
@@ -736,9 +737,9 @@ footer {
   .hero-copy {
     padding: 42px 24px 44px;
   }
-  .hero h1 {
+  /* .hero h1 {
     font-size: 42px;
-  }
+  } */
   .desktop-only {
     display: none;
   }
@@ -808,9 +809,9 @@ footer {
   }
 }
 @media (max-width: 390px) {
-  .hero h1 {
+  /* .hero h1 {
     font-size: 38px;
-  }
+  } */
   .hero-buttons {
     flex-direction: column;
     align-items: flex-start;

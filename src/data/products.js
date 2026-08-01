@@ -36,7 +36,7 @@ export const products = [
     actualName: null,
     category: "adult-rakhi",
     price: 45,
-    featured: true,
+    featured: false,
     image: "/images/products/adult_rakhis/adult-rakhi-002.webp",
   },
   {

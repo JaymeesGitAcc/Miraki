@@ -23,7 +23,7 @@ function Home() {
       >
         <div className="hero-copy">
           <p className="eyebrow">Handmade. Heartmade.</p>
-          <h1>
+          <h1 className="text-3xl md:text-5xl">
             Handcrafted
             <br />
             Creations for
@@ -50,9 +50,21 @@ function Home() {
         <div className="category-layout">
           <div className="category-grid">
             {categories.map(({ id, name, slug, icon }) => (
-              <Link to={`/categories/${slug}`} className="category" key={id}>
-                <span className="category-art">{icon}</span>
-                <b>{name}</b>
+              <Link
+                to={`/categories/${slug}`}
+                className="flex flex-col items-center gap-1"
+                key={id}
+              >
+                <div className="h-16 w-16 md:w-25 md:h-25 rounded-full overflow-hidden flex items-center justify-center border border-gray-100 text-center shadow shadow-primary">
+                  <img
+                    src={icon}
+                    alt={name}
+                    className="object-cover scale-110"
+                  />
+                </div>
+                <span className="text-xs md:text-sm font-sembibold text-center">
+                  {name}
+                </span>
               </Link>
             ))}
           </div>
@@ -81,9 +93,6 @@ function Home() {
         <div className="container">
           <div className="section-heading">
             <SpecialTitle>Featured Creations</SpecialTitle>
-            <a href="#featured" className="view-all">
-              View All
-            </a>
           </div>
           <div className="product-grid">
             {featuredProducts.map((product, index) => (

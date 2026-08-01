@@ -1,4 +1,4 @@
-import PlaceholderCategory from "@/components/PlaceholderCategory"
+import ComingSoon from "@/components/ComingSoon"
 import ProductCard from "@/components/ProductCard"
 import SpecialTitle from "@/components/SpecialTitle"
 import { categories } from "@/data/categories"
@@ -14,7 +14,7 @@ function CategoryPage() {
 
   const pageTitle = categories.find(c => c.slug === slug)?.name || "Title";
 
-  if (filteredProducts.length === 0) return <PlaceholderCategory />
+  if (filteredProducts.length === 0) return <ComingSoon category={pageTitle}/>
 
   return (
     <div className="min-h-[500px] bg-white p-4">

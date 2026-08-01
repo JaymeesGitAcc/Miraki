@@ -14,6 +14,7 @@ import { useState } from "react"
 import Logo from "@/components/Logo"
 import WhatsappIcon from "@/components/icons/WhatsappIcon"
 import SocialLinks from "@/components/SocialLinks"
+import { openWhatsApp } from "@/utils/whatsapp"
 
 export default function MainLayout() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -76,9 +77,9 @@ export default function MainLayout() {
             </Link>
           </nav>
           <div className="actions">
-            <a className="icon-btn outlined" href="#" aria-label="WhatsApp">
+            <button className="icon-btn outlined" onClick={() => openWhatsApp()} aria-label="WhatsApp">
               <WhatsappIcon />
-            </a>
+            </button>
           </div>
         </div>
       </header>
@@ -124,7 +125,7 @@ export default function MainLayout() {
             <p>
               <MapPin /> India
             </p>
-            <button className="whatsapp-btn">
+            <button className="whatsapp-btn" onClick={() => openWhatsApp()}>
               <WhatsappIcon className="h-4 w-4" />
               Chat on WhatsApp
             </button>
