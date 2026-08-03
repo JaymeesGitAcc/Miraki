@@ -9,7 +9,7 @@ import {
   Truck,
   X,
 } from "lucide-react"
-import { Link, Outlet } from "react-router-dom"
+import { Link, Outlet, useLocation } from "react-router-dom"
 import { useState } from "react"
 import Logo from "@/components/Logo"
 import WhatsappIcon from "@/components/icons/WhatsappIcon"
@@ -21,6 +21,14 @@ export default function MainLayout() {
   const date = new Date()
   const currentYear = date.getFullYear()
   const phone = import.meta.env.VITE_WHATSAPP_NUMBER
+
+  const { pathname, hash } = useLocation()
+  const activeLink =
+    pathname === "/"
+      ? !hash
+        ? "home"
+        : hash.split("").slice(1).join("")
+      : pathname.split("").slice(1).join("")
 
   const closeMenu = () => {
     if (menuOpen) {
@@ -57,27 +65,55 @@ export default function MainLayout() {
             {menuOpen ? <X /> : <Menu />}
           </button>
           <nav className={menuOpen ? "nav nav-open" : "nav"}>
-            <Link className="" to="/" onClick={closeMenu}>
+            <Link
+              className={`${activeLink === "home" ? "active" : ""}`}
+              to="/"
+              onClick={closeMenu}
+            >
               Home
             </Link>
-            <Link to="/#categories" onClick={closeMenu}>
+            <Link
+              to="/#categories"
+              className={`${activeLink === "categories" ? "active" : ""}`}
+              onClick={closeMenu}
+            >
               Shop
             </Link>
-            <Link to="/workshops" onClick={closeMenu}>
+            <Link
+              to="/workshops"
+              className={`${activeLink === "workshops" ? "active" : ""}`}
+              onClick={closeMenu}
+            >
               Workshops
             </Link>
-            <Link to="/catalogue" onClick={closeMenu}>
+            <Link
+              to="/catalogue"
+              className={`${activeLink === "catalogue" ? "active" : ""}`}
+              onClick={closeMenu}
+            >
               Catalogue
             </Link>
-            <Link to="/about" onClick={closeMenu}>
+            <Link
+              to="/about"
+              className={`${activeLink === "about" ? "active" : ""}`}
+              onClick={closeMenu}
+            >
               About Us
             </Link>
-            <Link to="/#footer" onClick={closeMenu}>
+            <Link
+              to="/#footer"
+              className={`${activeLink === "footer" ? "active" : ""}`}
+              onClick={closeMenu}
+            >
               Contact Us
             </Link>
           </nav>
           <div className="actions">
-            <button className="icon-btn outlined" onClick={() => openWhatsApp()} aria-label="WhatsApp">
+            <button
+              className="icon-btn outlined"
+              onClick={() => openWhatsApp()}
+              aria-label="WhatsApp"
+            >
               <WhatsappIcon />
             </button>
           </div>
