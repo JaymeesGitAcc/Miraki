@@ -7,6 +7,8 @@ export default function ProductCard({ product, className = "" }) {
   const name = product.actualName || product.name || ""
   const imageSource = product.image || "/images/placeholder-product.webp"
 
+  const productNumber = name ? name : product.productCode.split("-")[1]
+
   return (
     <article className={`product-card ${className}`}>
       <Link to={`/products/${product.productCode}`}>
@@ -20,7 +22,9 @@ export default function ProductCard({ product, className = "" }) {
         </div>
       </Link>
       <div className="product-content space-y-4">
-        <h3 className="">{name || product.productCode}</h3>
+        <h3 className="md:text-lg!">
+          {name ? name : `Design-${parseInt(productNumber)}`}
+        </h3>
         <div className="flex items-center justify-center font-bold">
           <IndianRupee size={14} className="currency" />
           <p>{product.price}</p>
