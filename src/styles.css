@@ -837,6 +837,9 @@ footer {
 }
 
 @media (max-width: 768px) {
+  .nav .active::after{
+    display: none;
+  }
   .about-text h1 {
     font-size: 1.7rem;
   }
