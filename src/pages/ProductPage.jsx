@@ -3,7 +3,7 @@ import { Star, ArrowLeft, ImageOff } from "lucide-react"
 import { Link, useParams } from "react-router-dom"
 import { products } from "@/data/products"
 import WhatsappIcon from "@/components/icons/WhatsappIcon"
-import { openWhatsApp } from "@/utils/whatsapp"
+import { openWhatsApp } from "@/utils/socials"
 
 export default function ProductPage() {
   const { id } = useParams()

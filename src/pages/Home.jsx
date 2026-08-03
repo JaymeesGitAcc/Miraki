@@ -38,9 +38,9 @@ function Home() {
             <Link to="/catalogue" className="primary-btn" href="#featured">
               Explore Collection
             </Link>
-            <a className="secondary-btn" href="#about">
+            <Link className="secondary-btn" to="/about">
               <CirclePlay /> Our Story
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -116,10 +116,12 @@ function Home() {
                 Know More <ChevronRight />
               </Link>
             </div>
-            <img
-              src="/images/placeholder-product.webp"
-              alt="Children crafting together"
-            />
+            <div className="workshop-image-container">
+              <img
+                src="/images/workshop/workshop-001.jpeg"
+                alt="Children crafting together"
+              />
+            </div>
           </article>
           <article className="workshop-card warm">
             <div>
@@ -132,10 +134,12 @@ function Home() {
                 Know More <ChevronRight />
               </Link>
             </div>
-            <img
-              src="/images/placeholder-product.webp"
-              alt="Online creative workshop"
-            />
+            <div className="workshop-image-container">
+              <img
+                src="/images/workshop/online-workshop-001.webp"
+                alt="Online creative workshop"
+              />
+            </div>
           </article>
         </div>
       </section>

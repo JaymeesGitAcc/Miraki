@@ -11,7 +11,7 @@ function PdfCard({ file }) {
         <img
           src={file.thumbnail || "/images/pdf-thumbnail.webp"}
           alt="pdf-thumbnail"
-          className="w-full h-full"
+          className="w-full h-full object-cover"
         />
       </div>
 

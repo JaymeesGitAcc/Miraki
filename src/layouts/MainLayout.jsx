@@ -14,7 +14,7 @@ import { useState } from "react"
 import Logo from "@/components/Logo"
 import WhatsappIcon from "@/components/icons/WhatsappIcon"
 import SocialLinks from "@/components/SocialLinks"
-import { openWhatsApp } from "@/utils/whatsapp"
+import { openWhatsApp } from "@/utils/socials"
 
 export default function MainLayout() {
   const [menuOpen, setMenuOpen] = useState(false)

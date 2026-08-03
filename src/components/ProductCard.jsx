@@ -1,5 +1,5 @@
-import { openWhatsApp } from "@/utils/whatsapp"
-import { IndianRupee } from "lucide-react"
+import { openWhatsApp } from "@/utils/socials"
+import { Eye, IndianRupee } from "lucide-react"
 import WhatsappIcon from "@/components/icons/WhatsappIcon"
 import { Link } from "react-router-dom"
 
@@ -20,19 +20,25 @@ export default function ProductCard({ product, className = "" }) {
         </div>
       </Link>
       <div className="product-content space-y-4">
-        <h3 className="">{name}</h3>
+        <h3 className="">{name || product.productCode}</h3>
         <div className="flex items-center justify-center font-bold">
           <IndianRupee size={14} className="currency" />
           <p>{product.price}</p>
         </div>
-        <div className="space-y-2">
-          <Link to={`/products/${product.productCode}`} className="text-xs block bg-white px-4 py-2 rounded-md text-primary! border border-primary">View product</Link>
+        <div className="md:flex md:items-center md:gap-2 block space-y-2 md:space-y-0">
+          <Link
+            to={`/products/${product.productCode}`}
+            className="flex text-primary! border border-primary items-center justify-center gap-1 text-xs block px-4 py-2 rounded-md md:text-base"
+          >
+            <Eye className="h-4 w-4" />
+            View
+          </Link>
           <button
-            className="whatsapp-btn"
+            className="flex border border-primary! items-center justify-center w-full text-xs gap-1 py-2 text-white! rounded-md bg-primary duration-150 md:text-base hover:bg-primary-hover"
             onClick={() => openWhatsApp(product)}
           >
-            <WhatsappIcon className="h-4 w-4" />
-            Enquire on WhatsApp
+            <WhatsappIcon className="h-3 w-3 md:h-4 md:w-4" />
+            Enquire
           </button>
         </div>
       </div>
