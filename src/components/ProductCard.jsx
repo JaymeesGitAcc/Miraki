@@ -27,7 +27,10 @@ export default function ProductCard({ product, className = "" }) {
         </h3>
         <div className="flex items-center justify-center font-bold">
           <IndianRupee size={14} className="currency" />
-          <p>{product.price}</p>
+          <p>
+            {product.price}{" "}
+            {product.priceLabel ? <span>{product.priceLabel}</span> : null}
+          </p>
         </div>
         <div className="md:flex md:items-center md:gap-2 block space-y-2 md:space-y-0">
           <Link

@@ -14,8 +14,16 @@ export default function ProductPage() {
 
   if (!product) return <ProductNotFound />
 
-  const { productCode, name, actualName, category, price, featured, image } =
-    product
+  const {
+    productCode,
+    name,
+    actualName,
+    category,
+    price,
+    featured,
+    image,
+    priceLabel,
+  } = product
 
   const title = name || actualName || null
 
@@ -78,7 +86,8 @@ export default function ProductPage() {
             )}
 
             <p className="font-sans text-2xl sm:text-3xl font-semibold text-text mb-6 sm:mb-8">
-              ₹{formattedPrice}
+              ₹{formattedPrice}{" "}
+              {priceLabel ? <span>{product.priceLabel}</span> : null}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 mb-8 sm:mb-10">
