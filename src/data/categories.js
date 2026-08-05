@@ -19,8 +19,8 @@ export const categories = [
   },
   {
     id: "torans-bandanwar",
-    name: "Torans / Bandanwar",
-    slug: "torans-bandanwar",
+    name: "Torans/Bandarwals",
+    slug: "bandarwals",
     icon: "/images/displays/torans-and-bandanwar.webp",
   },
   {
