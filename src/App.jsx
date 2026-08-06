@@ -9,6 +9,8 @@ import CataloguePage from "@/pages/CataloguePage"
 import ProductPage from "@/pages/ProductPage"
 import NotFoundPage from "@/pages/NotFoundPage"
 import WorkshopPage from "@/pages/WorkshopPage"
+import PrivacyPolicyPage from "@/pages/PrivacyPolicyPage"
+import ShippingDeliveryPage from "@/pages/ShippingDeliveryPage"
 
 function App() {
   return (
@@ -23,6 +25,8 @@ function App() {
           <Route path="catalogue" element={<CataloguePage />} />
           <Route path="products/:id" element={<ProductPage />} />
           <Route path="/workshops" element={<WorkshopPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />}/>
+          <Route path="/shipping-and-delivery" element={<ShippingDeliveryPage />}/>
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
