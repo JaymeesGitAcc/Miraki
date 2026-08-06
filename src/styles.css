@@ -341,16 +341,12 @@ a {
   color: var(--color-sage);
   font: 18px var(--font-sans);
 }
-.category-layout {
-  display: grid;
-  grid-template-columns: 1fr 266px;
-  align-items: center;
-  gap: 22px;
-}
+
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
-  gap: 25px 16px;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: space-evenly;
+  gap: 16px;
 }
 .category {
   min-width: 0;
@@ -377,6 +373,7 @@ a {
 }
 .kids-aside {
   min-height: 151px;
+  max-width: 300px;
   display: flex;
   align-items: flex-end;
   overflow: hidden;
@@ -384,6 +381,7 @@ a {
   border-radius: 9px;
   background: linear-gradient(120deg, #fff3dc, var(--color-peach));
   position: relative;
+  margin-block: 16px;
 }
 .kids-aside h3,
 .workshop-card h3 {
@@ -669,12 +667,6 @@ footer {
   .nav {
     gap: 18px;
   }
-  .category-layout {
-    grid-template-columns: 1fr;
-  }
-  .category-grid {
-    grid-template-columns: repeat(7, 1fr);
-  }
   .kids-aside {
     max-width: 390px;
     justify-self: center;
@@ -746,21 +738,12 @@ footer {
   .hero-copy {
     padding: 42px 24px 44px;
   }
-  /* .hero h1 {
-    font-size: 42px;
-  } */
+
   .desktop-only {
     display: none;
   }
-  .category-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 22px 10px;
-  }
   .category-art {
     width: 66px;
-  }
-  .kids-aside {
-    min-height: 135px;
   }
   .product-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -778,9 +761,6 @@ footer {
   .workshop-grid {
     grid-template-columns: 1fr;
   }
-  /* .workshop-card {
-    min-height: 164px;
-  } */
   .benefit-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px 0;
@@ -837,7 +817,7 @@ footer {
 }
 
 @media (max-width: 768px) {
-  .nav .active::after{
+  .nav .active::after {
     display: none;
   }
   .about-text h1 {
@@ -846,5 +826,36 @@ footer {
 
   .our-story-heading {
     font-size: 1.3rem;
+  }
+}
+
+@media (min-width: 330px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .category-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .kids-aside {
+    min-height: 143px;
+  }
+}
+
+@media (min-width: 992px) {
+  .category-layout {
+    display: grid;
+    grid-template-columns: 1fr 266px;
+    align-items: center;
+    gap: 20px;
+  }
+  .category-grid {
+    grid-template-columns: repeat(7, 1fr);
+  }
+
+  .kids-aside {
+    margin: 0;
   }
 }

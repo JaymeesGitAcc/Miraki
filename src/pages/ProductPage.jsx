@@ -15,18 +15,7 @@ export default function ProductPage() {
 
   if (!product) return <ProductNotFound />
 
-  const {
-    productCode,
-    name,
-    actualName,
-    category,
-    price,
-    featured,
-    image,
-    priceLabel,
-  } = product
-
-  const title = name || actualName || null
+  const { productCode, category, price, featured, image, priceLabel } = product
 
   const categoryLabel = category
     ? category
@@ -54,7 +43,7 @@ export default function ProductPage() {
             {!imgError && image ? (
               <img
                 src={image}
-                alt={title || "Product image"}
+                alt="Product image"
                 onError={() => setImgError(true)}
                 className="w-full h-full object-cover"
               />
@@ -74,19 +63,14 @@ export default function ProductPage() {
               </span>
             )}
 
-            {title && (
-              <h1 className="font-display text-2xl sm:text-3xl md:text-4xl text-text leading-tight mb-2">
-                {title}
-              </h1>
-            )}
-
             {productCode && (
               <p className="font-sans text-xs sm:text-sm text-text-light mb-4 sm:mb-6">
                 Code: {productCode}
               </p>
             )}
 
-            <p className="font-sans text-2xl sm:text-3xl font-semibold text-text mb-6 sm:mb-8">
+            <p className="font-sans text-xl sm:text-2xl font-semibold text-text mb-6 sm:mb-8">
+              <span>Price: </span>
               ₹{formattedPrice}{" "}
               {priceLabel ? <span>{product.priceLabel}</span> : null}
             </p>
@@ -99,7 +83,11 @@ export default function ProductPage() {
                 <WhatsappIcon className="w-4 h-4" />
                 Order on WhatsApp
               </button>
-              <ShareButton product={product} showLabel={true} className="rounded-full! text-base!" />
+              <ShareButton
+                product={product}
+                showLabel={true}
+                className="rounded-full! text-base!"
+              />
               <Link
                 to={`/categories/${category}`}
                 className="inline-flex items-center justify-center gap-2 border border-primary text-primary! hover:bg-primary hover:text-white! font-sans text-sm sm:text-base font-medium px-6 py-2 rounded-full transition-colors"

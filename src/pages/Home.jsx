@@ -55,7 +55,7 @@ function Home() {
                 className="flex flex-col items-center gap-1"
                 key={id}
               >
-                <div className="h-16 w-16 md:w-25 md:h-25 rounded-full overflow-hidden flex items-center justify-center border border-gray-100 text-center shadow shadow-primary">
+                <div className="h-16 w-16 md:w-25 md:h-25 rounded-full overflow-hidden flex items-center justify-center border border-gray-100 text-center shadow shadow-primary duration-150 hover:-translate-y-1">
                   <img
                     src={icon}
                     alt={name}
