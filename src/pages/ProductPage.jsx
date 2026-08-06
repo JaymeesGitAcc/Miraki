@@ -5,6 +5,7 @@ import { products } from "@/data/products"
 import WhatsappIcon from "@/components/icons/WhatsappIcon"
 import { openWhatsApp } from "@/utils/socials"
 import ProductNotFound from "@/components/ProductNotFound"
+import ShareButton from "@/components/ShareButton"
 
 export default function ProductPage() {
   const { id } = useParams()
@@ -90,7 +91,7 @@ export default function ProductPage() {
               {priceLabel ? <span>{product.priceLabel}</span> : null}
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-3 mb-8 sm:mb-10">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-3 mb-8 sm:mb-10">
               <button
                 onClick={() => openWhatsApp(product)}
                 className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-hover text-white! font-sans text-sm sm:text-base font-medium px-6 py-2 rounded-full transition-colors"
@@ -98,6 +99,7 @@ export default function ProductPage() {
                 <WhatsappIcon className="w-4 h-4" />
                 Order on WhatsApp
               </button>
+              <ShareButton product={product} showLabel={true} className="rounded-full! text-base!" />
               <Link
                 to={`/categories/${category}`}
                 className="inline-flex items-center justify-center gap-2 border border-primary text-primary! hover:bg-primary hover:text-white! font-sans text-sm sm:text-base font-medium px-6 py-2 rounded-full transition-colors"

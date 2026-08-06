@@ -2,6 +2,7 @@ import { openWhatsApp } from "@/utils/socials"
 import { Eye, IndianRupee } from "lucide-react"
 import WhatsappIcon from "@/components/icons/WhatsappIcon"
 import { Link } from "react-router-dom"
+import ShareButton from "@/components/ShareButton"
 
 export default function ProductCard({ product, className = "" }) {
   const name = product.actualName || product.name || ""
@@ -10,7 +11,7 @@ export default function ProductCard({ product, className = "" }) {
   const productNumber = name ? name : product.productCode.split("-")[1]
 
   return (
-    <article className={`product-card ${className}`}>
+    <article className={`product-card ${className} relative`}>
       <Link to={`/products/${product.productCode}`}>
         <div className="h-[150px] overflow-hidden">
           <img
@@ -47,6 +48,7 @@ export default function ProductCard({ product, className = "" }) {
             <WhatsappIcon className="h-3 w-3 md:h-4 md:w-4" />
             Enquire
           </button>
+          <ShareButton product={product} className="absolute top-2 right-2 z-10"/>
         </div>
       </div>
     </article>
