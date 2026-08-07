@@ -148,7 +148,7 @@ export default function MainLayout() {
             <Link to="/shipping-and-delivery">Shipping &amp; Delivery</Link>
             <a href="#">Returns &amp; Refunds</a>
             <Link to="/privacy-policy">Privacy Policy</Link>
-            <a href="#">Terms &amp; Conditions</a>
+            <Link to="/terms-conditions">Terms &amp; Conditions</Link>
           </div>
           <div>
             <h4>Get in Touch</h4>
