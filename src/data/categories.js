@@ -32,7 +32,7 @@ export const categories = [
   {
     id: "envelopes-cards",
     name: "Envelopes & Cards",
-    slug: "envelopes-cards",
+    slug: "envelopes-and-cards",
     icon: "/images/displays/envelope-and-card.webp",
   },
   {
