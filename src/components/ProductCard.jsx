@@ -22,7 +22,10 @@ export default function ProductCard({ product, className = "" }) {
       </Link>
       <div className="product-content space-y-4">
         <div className="flex items-center justify-center font-bold">
-          <IndianRupee size={14} className="currency" />
+          {product.price ? (
+            <IndianRupee size={14} className="currency" />
+          ) : null}
+
           <p className="md:text-lg!">
             {product.price}{" "}
             {product.priceLabel ? <span>{product.priceLabel}</span> : null}

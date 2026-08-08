@@ -70,8 +70,13 @@ export default function ProductPage() {
             )}
 
             <p className="font-sans text-xl sm:text-2xl font-semibold text-text mb-6 sm:mb-8">
-              <span>Price: </span>
-              ₹{formattedPrice}{" "}
+              {formattedPrice ? (
+                <>
+                  <span>Price: ₹</span>
+                  {formattedPrice}{" "}
+                </>
+              ) : null}
+
               {priceLabel ? <span>{product.priceLabel}</span> : null}
             </p>
 
