@@ -144,11 +144,12 @@ export default function MainLayout() {
           </div>
           <div>
             <h4>Customer Care</h4>
-            <a href="#">FAQs</a>
-            <Link to="/shipping-and-delivery">Shipping &amp; Delivery</Link>
-            <a href="#">Returns &amp; Refunds</a>
-            <Link to="/privacy-policy">Privacy Policy</Link>
+            <Link to="/faqs">FAQs</Link>
             <Link to="/terms-conditions">Terms &amp; Conditions</Link>
+            <Link to="/payment-policy">Payment Policy</Link>
+            <Link to="/shipping-and-delivery">Shipping &amp; Delivery</Link>
+            <Link to="/returns-refunds-policy">Returns &amp; Refunds</Link>
+            <Link to="/privacy-policy">Privacy Policy</Link>
           </div>
           <div>
             <h4>Get in Touch</h4>
@@ -156,7 +157,7 @@ export default function MainLayout() {
               <Phone /> {phone.split("").slice(2).join("")}
             </p>
             <p>
-              <Mail /> hello@merakibychhavi.com
+              <Mail /> meraki.by.chhavi@gmail.com
             </p>
             <p>
               <MapPin /> India

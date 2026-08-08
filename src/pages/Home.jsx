@@ -45,7 +45,10 @@ function Home() {
         </div>
       </section>
 
-      <section className="categories container" id="categories">
+      <section
+        className="categories container scroll-mt-20 md:scroll-mt-28"
+        id="categories"
+      >
         <SpecialTitle>Shop by Category</SpecialTitle>
         <div className="category-layout">
           <div className="category-grid">
